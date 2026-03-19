@@ -209,6 +209,13 @@ export default function Home() {
 
   return (
     <main className="page-shell">
+      <div className="sparkle-field" aria-hidden="true">
+        <span className="sparkle sparkle-one" />
+        <span className="sparkle sparkle-two" />
+        <span className="sparkle sparkle-three" />
+        <span className="sparkle sparkle-four" />
+      </div>
+
       <section className="hero">
         <div>
           <p className="eyebrow">Scheduled To-Do List</p>
